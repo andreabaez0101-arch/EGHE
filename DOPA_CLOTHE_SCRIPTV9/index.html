@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOPA Clothe - Tienda de Ropa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="clothing-store" id="clothingStore">
+    
+    <!-- Header -->
+    <header class="header animate-slide-left" style="animation-delay: 50ms;">
+      <div class="header-left">
+        <div class="header-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>
+          </svg>
+        </div>
+        <div class="header-text">
+          <span class="header-title">ROPA</span>
+          <span class="header-subtitle">PERSONALIZACIÓN</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top Right Info -->
+    <div class="top-right-info animate-slide-right" style="animation-delay: 100ms;">
+      <div class="info-box glass-panel">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12,6 12,12 16,14"/>
+        </svg>
+        <span id="clock">12:00</span>
+      </div>
+      <div class="info-box glass-panel money-box">
+        <span class="money-symbol">$</span>
+        <span>128</span>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      
+      <!-- Left Panel -->
+      <aside class="left-panel glass-panel animate-slide-left" style="animation-delay: 100ms;">
+        <div class="panel-content" id="panelContent">
+          <!-- Categories will be loaded here -->
+        </div>
+      </aside>
+
+      <!-- Center Character -->
+      <div class="center-area animate-fade-up" style="animation-delay: 150ms;">
+        <div class="character-placeholder">
+          <div class="character-silhouette">
+            <svg width="120" height="200" viewBox="0 0 120 200" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.3">
+              <ellipse cx="60" cy="30" rx="25" ry="28"/>
+              <path d="M35 58 Q20 70 15 100 L25 100 L30 75 L45 65"/>
+              <path d="M85 58 Q100 70 105 100 L95 100 L90 75 L75 65"/>
+              <path d="M40 60 L40 130 L30 190 L45 190 L55 135"/>
+              <path d="M80 60 L80 130 L90 190 L75 190 L65 135"/>
+              <path d="M40 60 Q60 70 80 60 L80 100 Q60 110 40 100 Z"/>
+            </svg>
+          </div>
+          <span class="placeholder-text">Personaje</span>
+        </div>
+      </div>
+
+      <!-- Right Hex Buttons -->
+      <nav class="right-nav animate-slide-right" style="animation-delay: 150ms;">
+        <button class="hex-button active" data-section="0" data-delay="30">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>
+            </svg>
+          </div>
+          <span class="hex-label">Torso</span>
+        </button>
+        
+        <button class="hex-button" data-section="1" data-delay="60">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="10" r="3"/>
+              <path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/>
+            </svg>
+          </div>
+          <span class="hex-label">Accesorios</span>
+        </button>
+        
+        <button class="hex-button" data-section="2" data-delay="90">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/>
+              <path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/>
+              <path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/>
+              <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>
+            </svg>
+          </div>
+          <span class="hex-label">Manos</span>
+        </button>
+        
+        <button class="hex-button" data-section="3" data-delay="120">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/>
+              <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/>
+              <path d="M16 17h4"/><path d="M4 13h4"/>
+            </svg>
+          </div>
+          <span class="hex-label">Piernas</span>
+        </button>
+
+        <div class="hex-separator"></div>
+
+        <button class="hex-button action-save" data-action="save" data-delay="150">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/>
+              <path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/>
+              <path d="M7 3v4a1 1 0 0 0 1 1h7"/>
+            </svg>
+          </div>
+          <span class="hex-label">Guardar</span>
+        </button>
+        
+        <button class="hex-button action-close" data-action="close" data-delay="180">
+          <div class="hex-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+            </svg>
+          </div>
+          <span class="hex-label">Cerrar</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Bottom Info Bar -->
+    <footer class="bottom-bar animate-fade-up" style="animation-delay: 200ms;">
+      <div class="controls-box glass-panel">
+        <div class="control-item">
+          <span class="control-key">R1</span>
+          <span class="control-label">Tienda Ropa</span>
+        </div>
+        <div class="control-divider"></div>
+        <div class="control-item">
+          <span class="control-key">ESC</span>
+          <span class="control-label">Salir</span>
+        </div>
+        <div class="control-divider"></div>
+        <div class="control-item">
+          <span class="control-key">ENTER</span>
+          <span class="control-label">Comprar</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FiveM Watermark -->
+    <div class="watermark animate-fade-up" style="animation-delay: 250ms;">
+      FiveM™
+    </div>
+
+  </div>
+
+  <!-- Save Modal -->
+  <div class="modal-overlay" id="saveModal">
+    <div class="modal-container">
+      <div class="modal-border-animation"></div>
+      <div class="modal-content">
+        <div class="modal-icon modal-icon-save">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/>
+            <path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/>
+            <path d="M7 3v4a1 1 0 0 0 1 1h7"/>
+          </svg>
+        </div>
+        <h3 class="modal-title">Confirmar Compra</h3>
+        <p class="modal-description">¿Deseas guardar los cambios de tu outfit?</p>
+        <div class="modal-total">
+          <span>Total:</span>
+          <span class="modal-price">$2,450</span>
+        </div>
+        <div class="modal-buttons">
+          <button class="modal-btn modal-btn-cancel" onclick="closeModal('saveModal')">Volver</button>
+          <button class="modal-btn modal-btn-confirm" onclick="confirmSave()">Confirmar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cancel Modal -->
+  <div class="modal-overlay" id="cancelModal">
+    <div class="modal-container">
+      <div class="modal-border-animation"></div>
+      <div class="modal-content">
+        <div class="modal-icon modal-icon-cancel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m15 9-6 6"/><path d="m9 9 6 6"/>
+          </svg>
+        </div>
+        <h3 class="modal-title">¿Cancelar cambios?</h3>
+        <p class="modal-description">Los cambios no guardados se perderán.</p>
+        <div class="modal-buttons">
+          <button class="modal-btn modal-btn-cancel" onclick="closeModal('cancelModal')">Volver</button>
+          <button class="modal-btn modal-btn-confirm" onclick="confirmCancel()">Salir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
